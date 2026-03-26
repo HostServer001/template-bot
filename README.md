@@ -7,4 +7,4 @@ open ```src/configurations/core.py```
 fill up ids and links sections
 
 working directory should be root of repo 
-and start command is ```python -m src```
+and start command is ```python -m src``` (for railway dploy)
